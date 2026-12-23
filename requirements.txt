@@ -1,0 +1,7 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+opencv-python
+# PyTorch: install from pytorch.org for your platform (CPU build is fine to start;
+# use Kaggle notebooks for GPU training)
